@@ -1,9 +1,15 @@
-import Nomes from './components/Nomes/Nomes.jsx'
+import CadastroNomes from './components/CadastroNomes/CadastroNomes.jsx'
+import CadastroObjetos from './components/CadastroObjetos/CadastroObjetos.jsx'
+import ListaUsuarios from './components/ListaUsuarios/ListaUsuarios.jsx'
+import UsuarioGitHub from './components/UsuarioGithub/UsuarioGitHub.jsx'
 
 function App() {
   return (
     <div>
-      <Nomes />
+      <CadastroNomes />
+      <CadastroObjetos />
+      <ListaUsuarios />
+      <UsuarioGitHub />
     </div>
   )
 }
