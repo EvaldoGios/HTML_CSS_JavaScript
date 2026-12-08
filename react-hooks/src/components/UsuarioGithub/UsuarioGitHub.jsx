@@ -1,4 +1,3 @@
-
 import { useState, useEffect } from 'react'
 import './UsuarioGitHub.css'
 
@@ -10,13 +9,11 @@ export default function UsuarioGitHub() {
     useEffect(() => {
         async function buscarUsuario() {
 
-            // Buscar informações do usuário
             const resposta = await fetch("https://api.github.com/users/EvaldoGios")
             const dados = await resposta.json()
 
             setUsuario(dados)
 
-            // Buscar repositórios
             const respostaRepos = await fetch("https://api.github.com/users/EvaldoGios/repos")
             const dadosRepos = await respostaRepos.json()
 
@@ -32,13 +29,13 @@ export default function UsuarioGitHub() {
 
             {usuario && (
                 <div className="perfil">
-                    <h2>{usuario.name}</h2>
-
                     <img
                         className="foto-perfil"
                         src={usuario.avatar_url}
                         alt="Foto do usuário"
                     />
+
+                    <h2>{usuario.name}</h2>
                 </div>
             )}
 
