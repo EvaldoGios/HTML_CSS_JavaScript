@@ -1,0 +1,156 @@
+html,
+body,
+#root {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    min-height: 100vh;
+}
+
+#root {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.cadastro-livros {
+    width: 100%;
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px;
+}
+
+.cadastro-livros {
+    width: 100%;
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px;
+    color: #f1f5f9;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.cadastro-livros h2 {
+    font-size: 24px;
+    margin-bottom: 22px;
+    color: #f8fafc;
+}
+
+.cadastro-livros input {
+    width: 100%;
+    padding: 13px 15px;
+    margin-bottom: 14px;
+    background: #1c1f27;
+    border: 1px solid #303642;
+    border-radius: 8px;
+    color: #f8fafc;
+    font-size: 15px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.cadastro-livros input:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+.cadastro-livros input::placeholder {
+    color: #858b98;
+}
+
+.cadastro-livros button {
+    padding: 11px 20px;
+    margin: 5px 8px 5px 0;
+    border: none;
+    border-radius: 7px;
+    background: #6366f1;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.cadastro-livros button:hover {
+    background: #4f46e5;
+    transform: translateY(-2px);
+}
+
+.cadastro-livros button:active {
+    transform: scale(0.97);
+}
+
+.cadastro-livros button:nth-of-type(2) {
+    background: #374151;
+}
+
+.cadastro-livros button:nth-of-type(2):hover {
+    background: #4b5563;
+}
+
+.cadastro-livros hr {
+    border: none;
+    border-top: 1px solid #303642;
+    margin: 35px 0;
+}
+
+.livro-card {
+    background: #191c24;
+    border: 1px solid #292e39;
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 16px;
+    transition: 0.2s;
+}
+
+.livro-card:hover {
+    border-color: #6366f1;
+    transform: translateY(-3px);
+}
+
+.livro-card h3 {
+    font-size: 19px;
+    color: #f8fafc;
+    margin-bottom: 12px;
+}
+
+.livro-card p {
+    color: #a1a8b5;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.livro-card button:first-of-type {
+    background: #2563eb;
+    margin-top: 10px;
+}
+
+.livro-card button:first-of-type:hover {
+    background: #1d4ed8;
+}
+
+.livro-card button:last-of-type {
+    background: #dc2626;
+    margin-top: 10px;
+}
+
+.livro-card button:last-of-type:hover {
+    background: #b91c1c;
+}
+
+@media (max-width: 600px) {
+    .cadastro-livros {
+        padding: 20px;
+        margin: 20px auto;
+    }
+
+    .cadastro-livros h2 {
+        font-size: 21px;
+    }
+
+    .livro-card {
+        padding: 17px;
+    }
+}
